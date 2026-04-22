@@ -1,7 +1,11 @@
-﻿import { useState } from 'react'
+import { useEffect, useState } from 'react'
 
 function SearchBar({ defaultValue, onSearch }) {
   const [value, setValue] = useState(defaultValue)
+
+  useEffect(() => {
+    setValue(defaultValue)
+  }, [defaultValue])
 
   const handleSubmit = (event) => {
     event.preventDefault()
@@ -16,10 +20,10 @@ function SearchBar({ defaultValue, onSearch }) {
         type="text"
         value={value}
         onChange={(event) => setValue(event.target.value)}
-        placeholder="Поиск по автору, названию, теме"
+        placeholder="Search by author, title or topic"
       />
-      <button className="search__button" type="submit">
-        Найти
+      <button className="button button--dark" type="submit">
+        Search
       </button>
     </form>
   )

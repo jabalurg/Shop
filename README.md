@@ -1,16 +1,89 @@
-# React + Vite
+# BookStor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+BookStor is a multi-page React online bookstore built for a frontend coursework project. It uses a real public API, stores user data in `localStorage`, and includes both customer and admin flows.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Main page with hero section, search and live book catalog
+- Registration & Login page with demo admin account
+- About us page explaining the store and frontend topics used
+- Admin panel to manage homepage text and featured query
+- Cart page with quantity controls and checkout simulation
+- Open Library API integration
+- `localStorage` for users, session, cart, settings and orders
+- Async functions for API loading and checkout flow
 
-## React Compiler
+## Pages
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- `/` main page
+- `/auth` registration & login page
+- `/about` about us page
+- `/admin` admin panel
+- `/cart` shopping cart
 
-## Expanding the ESLint configuration
+## Demo admin account
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Email: `admin@bookstor.shop`
+- Password: `admin123`
+
+## Tech stack
+
+- React
+- React Router
+- Vite
+- Open Library API
+- Local Storage
+
+## Project structure
+
+```text
+src/
+  components/
+  pages/
+  utils/
+  App.jsx
+  App.css
+  main.jsx
+```
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+## Deploy
+
+The project is prepared for both Netlify and Vercel:
+
+- `netlify.toml` is included for Netlify
+- `vercel.json` is included for Vercel
+
+### Netlify
+
+1. Import the GitHub repository into Netlify
+2. Build command: `npm run build`
+3. Publish directory: `dist`
+
+### Vercel
+
+1. Import the GitHub repository into Vercel
+2. Framework preset: `Vite`
+3. Output directory: `dist`
+
+## Coursework topics covered
+
+- Multi-page frontend application
+- GitHub repository
+- README documentation
+- API usage
+- `localStorage`
+- Async functions
+- Meaningful online shop structure

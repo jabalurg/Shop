@@ -1,4 +1,4 @@
-﻿import { formatAuthors } from '../utils/books'
+import { formatAuthors } from '../utils/books'
 
 function BookCard({ book, onAdd }) {
   return (
@@ -7,7 +7,7 @@ function BookCard({ book, onAdd }) {
         {book.thumbnail ? (
           <img src={book.thumbnail} alt={book.title} />
         ) : (
-          <div className="card__placeholder">Без обложки</div>
+          <div className="card__placeholder">No cover</div>
         )}
       </div>
       <div className="card__body">
@@ -22,10 +22,10 @@ function BookCard({ book, onAdd }) {
         </div>
         <div className="card__actions">
           <a className="link" href={book.infoLink} target="_blank" rel="noreferrer">
-            Подробнее
+            Details
           </a>
-          <button className="icon-button" type="button" onClick={() => onAdd(book)}>
-            +
+          <button className="button button--round button--dark" type="button" onClick={() => onAdd(book)}>
+            Add
           </button>
         </div>
       </div>
